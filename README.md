@@ -7,6 +7,11 @@
 Load a photo or scan of a work order, delivery note, invoice or receipt, click **Recognize**,<br>
 and every *field : value* pair on the page lands in a tidy table.
 
+<p align="center">
+  <a href="media/intro.mp4"><img src="media/intro.webp" width="840" alt="A delivery note turns into a table: each field flies from the paper into its row"></a><br>
+  <sub>A sample delivery note (fictional data). Click for the full video.</sub>
+</p>
+
 **English** · [繁體中文](README.zh-TW.md)
 
 <p>

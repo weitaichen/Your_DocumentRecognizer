@@ -7,6 +7,11 @@
 載入工單、出貨單、收貨單、發票或收據的照片或掃描檔，按一下 **辨識**，<br>
 頁面上每一組「欄位 : 數值」都會整理成清楚的表格。
 
+<p align="center">
+  <a href="media/intro.mp4"><img src="media/intro.webp" width="840" alt="出貨單上的每個欄位一格一格飛進右側表格"></a><br>
+  <sub>範例出貨單（虛構資料）。點圖看完整影片。</sub>
+</p>
+
 [English](README.md) · **繁體中文**
 
 <p>
